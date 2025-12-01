@@ -1,0 +1,333 @@
+/* ==============================
+   VARIABLES DE COLOR
+================================= */
+:root {
+  --beige: #fdf4e6;
+  --negro: #111;
+  --morado-1: #9c48f0;
+  --morado-2: #1b042a;
+  --accent: #ff8c00;
+}
+
+/* ==============================
+   ACCESIBILIDAD
+================================= */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px 16px;
+  z-index: 100;
+  border-radius: 0 0 8px 0;
+  transition: top 0.3s;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* ==============================
+   GENERAL
+================================= */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--beige);
+  color: var(--negro);
+  line-height: 1.6;
+}
+
+/* ==============================
+   ENCABEZADO
+================================= */
+header {
+  background: linear-gradient(135deg, var(--morado-1), var(--morado-2));
+  color: white;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 4px 4px; /* menos padding */
+}
+
+header .descripcion,
+header #selectorIdioma {
+  margin-top: 5px;
+  font-size: 0.9rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-family: "Creepster", cursive;
+}
+
+header .logo img {
+  width: 150px;
+  margin: 2px auto;
+  display: block;
+}
+
+header .bienvenida {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--accent);
+}
+
+/* ==============================
+   MENÚ CARDS
+================================= */
+.menu-cards {
+  padding: 2px 2px;
+  text-align: center;
+}
+
+.menu-cards h2 {
+  font-family: "Creepster", cursive;
+  font-size: 2rem;
+  color: var(--morado-1);
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 50px;
+}
+
+.card {
+  background-color: #fff;
+  border: 3px solid var(--morado-1);
+  color: var(--negro);
+  padding: 18px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.25);
+}
+.card img {
+  width: 80px;
+  height: auto;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 8px;
+}
+
+.card:hover,
+.card:focus {
+  background-color: var(--accent);
+  color: #fff;
+  transform: scale(1.05);
+  outline: none;
+}
+
+/* ==============================
+   CONTENIDO PRINCIPAL
+================================= */
+section.content {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+section.content h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--morado-1);
+  font-family: "Creepster", cursive;
+}
+section.content p,
+section.content ul {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+section.content ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.item img {
+  max-width: 120px;
+  border-radius: 8px;
+}
+
+/* ==============================
+   EVENTOS / GALERÍA / PELÍCULAS
+================================= */
+.eventos-imgs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.eventos-imgs img {
+  max-width: 200px;
+  border-radius: 10px;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  justify-content: center;
+}
+.galeria-grid img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#peliculas div {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+#peliculas img {
+  max-width: 200px;
+  border-radius: 10px;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1px;
+  margin-top: 5px;
+  font-size: 0.9rem;
+}
+
+/* ==============================
+   MEDIA QUERIES
+================================= */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+  .item {
+    flex-direction: column;
+    text-align: center;
+  }
+  .card-container {
+    flex-direction: column;
+  }
+  section.content {
+    padding: 30px 15px;
+  }
+}
+/* ===== SLIDER ===== */
+.slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.slider img {
+  width: 200px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.slider-btn {
+  background-color: var(--morado-1);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.slider-btn:hover {
+  background-color: var(--accent);
+}
+#slider-section {
+  margin-top: 0;       /* Elimina margen superior del section */
+  padding-top: 0;      /* Elimina padding superior si lo tiene */
+}
+
+#slider-section h2 {
+  margin-top: 0;       /* Elimina margen superior del título */
+  padding-top: 0;
+}
+
+/* ===== MENÚ DESPLEGABLE ===== */
+.dropdown-menu {
+  position: relative;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+#menuBtn {
+  background-color: var(--morado-1);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+#menuBtn:hover {
+  background-color: var(--accent);
+}
+
+#menuList {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #fff;
+  border: 2px solid var(--morado-1);
+  border-radius: 8px;
+  list-style: none;
+  padding: 10px 0;
+  min-width: 150px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+#menuList li {
+  padding: 8px 15px;
+}
+
+#menuList li a {
+  text-decoration: none;
+  color: var(--negro);
+  display: block;
+}
+
+#menuList li a:hover {
+  background-color: var(--accent);
+  color: white;
+  border-radius: 5px;
+}
+
+
+
+
+
+

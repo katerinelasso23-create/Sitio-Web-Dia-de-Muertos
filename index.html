@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Día de Muertos</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Creepster&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Enlace de accesibilidad -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Encabezado -->
+  <header>
+    <h1 class="titulo">Día de Muertos</h1>
+    <div class="logo">
+      <img src="images/logo dia de muertos.png" alt="Calavera colorida con flores, logo del Día de Muertos" />
+    </div>
+    <p class="descripcion">
+      Extender la tradición de México del DÍA DE MUERTOS como una experiencia cultural única, 
+      destacando su importancia histórica, espiritual y social.
+    </p>
+    <p id="bienvenidaMsg" class="bienvenida">
+  Recordar es volver a vivir: ¡Bienvenidos!
+</p>
+<div id="selectorIdioma">
+  <button data-lang="español">Español</button>
+  <button data-lang="ingles">Inglés</button>
+  <button data-lang="frances">Francés</button>
+  <button data-lang="aleman">Alemán</button>
+  <button data-lang="italiano">Italiano</button>
+</div>
+    <!-- Menú desplegable -->
+<nav class="dropdown-menu">
+  <button id="menuBtn">Secciones ▼</button>
+  <ul id="menuList" hidden>
+    <li><a href="#tradiciones">Tradiciones</a></li>
+    <li><a href="#eventos">Eventos</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#peliculas">Películas / Series</a></li>
+  </ul>
+</nav>
+  </header>
+
+  <!-- Menú visual -->
+  <nav aria-label="Secciones principales">
+    <section class="menu-cards">
+      <h2>Acerca de</h2>
+      <p>Aprende sobre la historia y el significado del Día de Muertos</p>
+      <div class="card-container">
+        <button class="card" id="tradicionesBtn">Tradiciones
+          <img src="images/Tradiciones.jpg" alt="Mesa de altar con flores de cempasúchil y velas">
+        </button>
+        <button class="card" id="eventosBtn">Eventos
+          <img src="images/Eventos.jpg" alt="Desfile colorido de Día de Muertos con calaveras gigantes">
+        </button>
+        <button class="card" id="galeriaBtn">Galería
+          <img src="images/Galeria.jpeg" alt="Fotografías de altares y ofrendas mexicanas">
+        </button>
+        <button class="card" id="peliculasBtn">Películas / Series
+          <img src="images/Peliculas y series.jpg" alt="Carteles de películas inspiradas en Día de Muertos">
+        </button>
+      </div>
+    </section>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main id="main-content">
+    <!-- Tradiciones -->
+    <section id="tradiciones" class="content" hidden>
+      <h2>Tradiciones</h2>
+      <p class="subtexto">Explora las costumbres que definen el Día de Muertos</p>
+      <ul>
+        <li>
+          <div class="item">
+            <div class="texto">
+              <strong>Altares:</strong> Con flores, fotos, velas y comida.
+              <p class="subtexto">Aprende sobre los altares y las ofrendas que se colocan para honrar a los difuntos.</p>
+            </div>
+            <img src="images/Altares y ofrendas.jpg" alt="Altar decorado con flores de cempasúchil, velas y fotos familiares.">
+          </div>
+        </li>
+
+        <li>
+          <div class="item">
+            <div class="texto">
+              <strong>Pan de muerto:</strong> Pan simbólico.
+              <p class="subtexto">Descubre el tradicional pan de muerto con su sabor y diseño únicos.</p>
+            </div>
+            <img src="images/Pan de muerto.jpg" alt="Pan de muerto tradicional con azúcar y forma circular.">
+          </div>
+        </li>
+
+        <li>
+          <div class="item">
+            <div class="texto">
+              <strong>Flores y Símbolos:</strong> Flor guía de las almas.
+              <p class="subtexto">Conoce las flores de cempasúchil, el papel picado y los colores simbólicos.</p>
+            </div>
+            <img src="images/flores y simbolos.jpg" alt="Flores de cempasúchil naranjas y papel picado decorativo.">
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Eventos -->
+    <section id="eventos" class="content" hidden>
+      <h2>Eventos</h2>
+      <p><strong>Celebraciones en México:</strong> CDMX, Pátzcuaro, Oaxaca.</p>
+      <p><strong>Festivales internacionales relacionados con el Día de Muertos.</strong></p>
+      <div class="eventos-imgs">
+        <img src="images/festividad.jpg" alt="Festival con personas disfrazadas en celebración del Día de Muertos.">
+        <img src="images/mexico.jpg" alt="Desfile en Ciudad de México durante el Día de Muertos.">
+        <img src="images/Fiesta.jpg" alt="Personas celebrando con calaveras gigantes y música.">
+       </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="content" hidden>
+      <h2>Galería</h2>
+      <p><strong>Fotografías:</strong> Altares, desfiles y colores tradicionales.</p>
+      <div class="galeria-grid">
+        <img src="images/foto 1.jpg" alt="Altar con velas y pan de muerto.">
+        <img src="images/foto 2.jpg" alt="Desfile de calaveras en la calle.">
+        <img src="images/foto 3.jpg" alt="Papel picado de colores vibrantes.">
+        <img src="images/foto 4.jpg" alt="Niños con maquillaje de catrina.">
+        <img src="images/foto 5.jpg" alt="Calle decorada con cempasúchil.">
+        <img src="images/foto 6.jpg" alt="Altares familiares con ofrendas.">
+        <img src="images/foto 7.jpg" alt="Velas encendidas de noche.">
+        <img src="images/foto 8.jpg" alt="Festival del Día de Muertos en Oaxaca.">
+        <img src="images/foto 9.jpg" alt="Detalle de calaverita de azúcar.">
+        <img src="images/foto 10.jpg" alt="Flores de cempasúchil en un altar.">
+      </div>
+    </section>
+
+    <!-- Películas y series -->
+    <section id="peliculas" class="content" hidden>
+      <h2>Películas y Series</h2>
+      <ul>
+        <li><strong>Películas:</strong> Coco, El Libro de la Vida, Día de Muertos.</li>
+        <div>
+          <img src="images/pelicula coco.jpg" alt="Escena de la película Coco.">
+          <img src="images/pelicula el libro de la vida.jpg" alt="Escena colorida de El Libro de la Vida.">
+          <img src="images/pelicula dia de muertos.jpg" alt="Cartel de la película Día de Muertos.">
+        </div>
+        <li><strong>Series:</strong> Maya y los tres, Las Leyendas.</li>
+        <div>
+          <img src="images/serie maya y los tres.jpg" alt="Personajes principales de la serie Maya y los tres.">
+          <img src="images/serie Elena of Avalor.jpg" alt="Personaje de la serie Elena of Avalor.">
+        </div>
+      </ul>
+    </section>
+  </main>
+  <!-- JS -->
+  <script>
+    // Mostrar y ocultar secciones de contenido
+    function mostrarSeccion(id) {
+      document.querySelectorAll(".content").forEach(sec => sec.hidden = true);
+      document.getElementById(id).hidden = false;
+    }
+
+    document.getElementById('tradicionesBtn').addEventListener('click', () => mostrarSeccion('tradiciones'));
+    document.getElementById('eventosBtn').addEventListener('click', () => mostrarSeccion('eventos'));
+    document.getElementById('galeriaBtn').addEventListener('click', () => mostrarSeccion('galeria'));
+    document.getElementById('peliculasBtn').addEventListener('click', () => mostrarSeccion('peliculas'));
+  </script>
+  <section id="slider-section" class="content">
+  <h2>Galería en Slider</h2>
+
+  <div class="slider">
+    <button id="prevBtn" class="slider-btn">⟨</button>
+
+    <img id="sliderImg" src="images/1.png" alt="Imagen del slider">
+
+    <button id="nextBtn" class="slider-btn">⟩</button>
+  </div>
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2025 Día de Muertos - México</p>
+  </footer>
+</section>
+  <!-- Enlace al archivo JavaScript -->
+  <script src="script.js"></script>
+  <audio id="musica" loop>
+  <source src="Carlos Rivera.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio.
+</audio>
+
+<script>
+  // Reproducir música al primer click en la página
+  document.addEventListener('click', function() {
+    const audio = document.getElementById('musica');
+    audio.play();
+  }, { once: true });
+</script>
+</body>
+</html>
+
+
+
+
